@@ -1,5 +1,7 @@
 # Aktuality
 
+28.7.2026: Konečně jsem dodělal dlouho slibovaný český a slovenský překlad k Feather wiki. [Česká mutace FW](https://nastroje.egdilna.cz/featherwiki) je u nás v nástrojích a jinak je i ofiko na [Codeberg Featherwiki repo](https://codeberg.org/alamantus/featherwiki)
+
 20.7.2026: O dovolené na chalupce mám zase trochu čas na to, na co obvykle čas není. A tak jsem přidal minulý týden i dva podcastíky o AI. A to [Technologické okénko Vyhodit programátory a nahradit je AI nejde. Ale proč- - YouTube](https://www.youtube.com/watch?v=TdZ8zjEftHQ) a můj klasický podcast [Audiopodcast Jdu si hrát s cowork a AI na přístupnost - YouTube](https://www.youtube.com/watch?v=UVCfSlbbklo). Snad se budou líbit.
 
 
@@ -151,6 +153,7 @@ Migrováno z původního webu na micro.blog
 
 Jsem na 
 
+* [TikToku](https://www.tiktok.com/@michalrada266?_r=1&_t=ZN-98LzhsHC8Ji)
 * Swopi: https://swopi.co/michalrada
 * SubStacku: https://michalrada.substack.com
 * Youtube: https://youtube.com/@michalrada
