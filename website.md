@@ -1,5 +1,8 @@
 # Aktuality
 
+22.9.2026: Na https://shm.to/etrcz je můj nový skill pro tvorbu ETR textů, informace s vysvětlením v sekci Články i tady na webu.
+
+
 28.7.2026: Konečně jsem dodělal dlouho slibovaný český a slovenský překlad k Feather wiki. [Česká mutace FW](https://nastroje.egdilna.cz/featherwiki) je u nás v nástrojích a jinak je i ofiko na [Codeberg Featherwiki repo](https://codeberg.org/alamantus/featherwiki)
 
 20.7.2026: O dovolené na chalupce mám zase trochu čas na to, na co obvykle čas není. A tak jsem přidal minulý týden i dva podcastíky o AI. A to [Technologické okénko Vyhodit programátory a nahradit je AI nejde. Ale proč- - YouTube](https://www.youtube.com/watch?v=TdZ8zjEftHQ) a můj klasický podcast [Audiopodcast Jdu si hrát s cowork a AI na přístupnost - YouTube](https://www.youtube.com/watch?v=UVCfSlbbklo). Snad se budou líbit.
@@ -21,7 +24,7 @@ multisection
 
 Já žiju. Sice [nevidím](#ja-nevidim), ale normálně [pracuju](#ja-pracuju) a [bavím se](#ja-se-bavim), jako IT novinář taky [publikuju](#ja-publikuju), i jinak [tvořím](#ja-tvorim), hraju s technikou a tak vůbec...
 
-### Kdo jsem? 
+### Kdo jsem?
 
 Jmenuju se Michal Rada, narodil jsem se v roce 1979 (takže už jsem asi boomer, co) a dělám spoustu zajímavých i nezajímavých věcí. [Jsem nevidomý])#ja-nevidim) a tedy mám na svět dost divný úhel pohledu. Mám zajímavou práci co mě baví, spoustu zájmů, rád čtu a vůbec dělám pár docela úchylných věcí kolem.
 
@@ -49,27 +52,42 @@ Propadl jsem wibecodingu ještě v době, kdy to nebylo cool. A rád a často vb
 - Mám [GitHub](https://github.com/michalradacz), kde je toho daleko víc a i projekty, na kterých se jen drobně skromně podílím, jako je třeba Archi, PlantUML a Další.
 - A i tenhle redakční miniCMS systém ve kterém je dělaný tento web [MD2web](https://michalrada.cz/md2web)
 
-## ✏️Šílené experimenty
+## Šílené experimenty
 
 Protože mi stran funkcí a třeba i přístupnosti nevyhovují a dost často ani nefungují klasické nástroje, tak jsem se pustil do několika experimentů, kterými jednak trénuju svoje dev skilly a taky tím ukazuju, že i zdánlivě neřešitelné se dá udělat jednoduše a přístupně.
 
-- [x] sem ten podcast k vibecodingu
 
 Aby bylo jasno, tak nechci kazit byznys velkým firmám a nechci dělat konmurenci, víc o důvodech, proč to dělám jsem se rozpovídal v podcastu [Audiopodcast Wibecoding je užitečný, ale zatraceně nejednoduchý - a vy se nenechte napálit](https://youtu.be/jl_3AbUsWmU)
 
 Na mém YouTube kanálu
 
-- [x] opravit odkaz audiopodcastu k vibecodingu
 
 # Články
 
 articles
 
+## Udělal jsem skill pro AI pro tvorbu a převod textů do ETR
+
+Datum: 22. 9. 2026
+
+Tagy: bleskovky, já pracuju, osvěta ozp, umělá inteligence, já tvořím, nástroje
+
+ETR je text pro snadné čtení (jako easy to read). Jde o to tvořit texty tak, aby byly srozumitelné. Začalo to především pro osoby se mentálním postižením, ale dnes to má daleko širší záběr. A já měl úkol, když se tak hrabu v té umělé inteligenci, naučit jí s tímhle pomáhat.
+
+A tak jsem vytvořil skill pro AI, co umí převod normálního nesrozumitelného textu do podoby ETR, sledování pravidel apod. A nezůstalo, jak je u mě zvykem, jen u prostého skillu pro AI. Ten je mimochodem dost vymazlenej.
+
+Udělal jsem [Mikroweb s nástroji nejen pro AI ke tvorbě snadno čitelného textu](https://shm.to/etrcz)
+
+A tam najdete nejen samotný AI skill fungující ve všech nástrojích, ale i další technicky orientované nástroje, jako jsou sémantická jazyková pravidla pro český i anglický ETR apod. Koho to zajímá, mrkněte se sami.
+
+Cílem je, aby úřadům a dalším institucím tvořícím texty v ETR umělá inteligence pomáhala, oni se to tím učili a hlavné aby se konečně hnula tvorba ETR nejen ve veřejné správě.
+
+
 ## Přejmenoval jsem Blogísek na Články
 
 Datum: 6.7.2026
 
-Tagy: Bleskovky
+Tagy: bleskovky
 
 Ano, uznávám, že s tím **Blogísek** jsem to trochu přehnal. Jo jako jsem infantilní, ale ne zase tak moc. Vyhledal jsem si Blogísek na Google a… Jdu za kamarádkou psychiatričkou pro vagon prášků a … Přejmenoval jsem. A jsem tomu rád, tohohle se fakt účastnit nechci :-)
 
@@ -85,7 +103,7 @@ V Soběslavi jsem já (jo fakt já sám díky popiskům ve VoiceVista) objevil k
 
 Datum: 22. 6. 2026
 
-Tagy: Já, bleskovky
+Tagy: já, bleskovky
 
 Moc díky za všechny přáníčka k narozenínám. Tady je k tomu takový malý děkovný [Audiopodcast Moc moc moc díky za přáníčka - YouTube](https://www.youtube.com/watch?v=ISEW1GW57N4)
 
@@ -120,7 +138,7 @@ I mě samozřejmě dostihl tzv. wibecoding, tedy tvorba aplikací s UI. Ale ono 
 
 Ostatně, mrkněte na [nástroje](https://egdilna.github.io/nastroje) a posuďte sami. A to tam zdaleka nejsou všechny.
 
-Trochu jsem se o tom rozpovídal dnes ráno, poslechněte si na Youtube  [Audiopodcast Wibecoding je užitečný, ale zatraceně nejednoduchý - a vy se nenechte napálit](https://youtu.be/jl_3AbUsWmU)
+Trochu jsem se o tom rozpovídal dnes ráno, poslechněte si na Youtube [Audiopodcast Wibecoding je užitečný, ale zatraceně nejednoduchý - a vy se nenechte napálit](https://youtu.be/jl_3AbUsWmU)
 
 Migrováno z původního webu na micro.blog
 
@@ -138,7 +156,7 @@ Je jaro, všechno nám kvete a pučí a s koncem školního roku stoupá žákov
 * Šel jsem tam s divným pocitem, abych nenudil buď ty mladší, nebo ty starší, protože jsou v jedné skupině.
 
 
-Zvláštní prostředí, říká se tomu takzvaná domácí škola, kdy děti jsou na domácí výuce z různých škol, ale tráví čas spolu pod dozorem nějakých odborně zdatných lidí, tady se například celkem o maximálně 20 dětí starají dva až tři dospělí a obě dámy mají zkušenosti se speciální pedagogikou a s učením obecně. Pro mě trochu nepředstavitelné je to, že tahle skupina, přičemž nechci záměrně používat termín dětská skupina, Tak tahle skupina dětí v domácí škole je opravdu od nějakých 8 let až do 15. A já si upřímně ani jako učitel nedokážu představit, že bych měl vyučovat děti v takovém věkovém rozpětí. Smekám před nimi fíkus. Klobouk smeknout nemůžu, protože jsem za prvé žádný neměl a za druhé jsem seděl pod fíkusem, který mi klobouk nahrazoval. Ale o tom se bavit nechci. 
+Zvláštní prostředí, říká se tomu takzvaná domácí škola, kdy děti jsou na domácí výuce z různých škol, ale tráví čas spolu pod dozorem nějakých odborně zdatných lidí, tady se například celkem o maximálně 20 dětí starají dva až tři dospělí a obě dámy mají zkušenosti se speciální pedagogikou a s učením obecně. Pro mě trochu nepředstavitelné je to, že tahle skupina, přičemž nechci záměrně používat termín dětská skupina, Tak tahle skupina dětí v domácí škole je opravdu od nějakých 8 let až do 15. A já si upřímně ani jako učitel nedokážu představit, že bych měl vyučovat děti v takovém věkovém rozpětí. Smekám před nimi fíkus. Klobouk smeknout nemůžu, protože jsem za prvé žádný neměl a za druhé jsem seděl pod fíkusem, který mi klobouk nahrazoval. Ale o tom se bavit nechci.
 
 Byla to pro mě zase úplně zvláštní zkušenost, protože mám samozřejmě už poměrně zaběhlé různé prezentace a ukázky ve školách, Ať už na prvním nebo na druhém stupni základní školy a tady to byla spíš taková beseda. Seděli jsme a povídali jsme si, jak už to tak bývá, tak jsem si hlavně povídal já, Ale byly tam skutečně i zvědavé otázky a docela mě překvapilo, Že jsme to dokázali udělat tak, že se ani menší, ani větší děti nenudili. Tedy alespoň to nedávali tak najevo, abych to i já poznal. Tak snad to bylo pro všechny zajímavé.
 
@@ -151,7 +169,7 @@ Migrováno z původního webu na micro.blog
 
 # Jsem na...
 
-Jsem na 
+Jsem na
 
 * [TikToku](https://www.tiktok.com/@michalrada266?_r=1&_t=ZN-98LzhsHC8Ji)
 * Swopi: https://swopi.co/michalrada
