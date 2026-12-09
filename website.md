@@ -61,10 +61,28 @@ Aby bylo jasno, tak nechci kazit byznys velkým firmám a nechci dělat konmuren
 
 Na mém YouTube kanálu
 
-
 # Články
 
 articles
+
+## Tak tomu jdu naproti?
+
+Datum: 9.12.2026
+
+Tagy: bleskovky, já pracuju
+
+
+Tak jsem šel svému přání naproti. Cítím, že bych se rád posunul, tak jsem se nabídl zatím na LinkedInu. A ono nic...
+
+
+
+Dal jsem si na svůj LI následující postík:
+
+Možná nabídka pro vás: Pravděpodobně mě čeká konec jednoho velkého a časově náročného angažmá, které nebudu blíže specifikovat. Znamená to, že budu mít více volného času a méně práce, a tak přemýšlím, kam své kroky nasměrovat dál. Veřejné správě a e-governmentu se věnuji již velmi dlouho a začínám cítit, že vše, co jsem tomuto tématu mohl dát, jsem mu už dal.
+
+Co tedy dál? Mojí druhou prací a vášní je umělá inteligence. Chci ji však stavět a řešit zcela jinak, než je zde zvykem na základě instrukčního trénování a s využitím agentů, kteří mají podrobné zadání ohledně toho, co mají a nemají dělat a dokážou správně využívat dostupné zdroje. Říkám si, že by o tento přístup mohla stát nějaká firma, která zatím třeba jen netuší, že něco takového existuje a jak efektivně to může fungovat.
+
+Protože člověk by měl jít svým přáním naproti, mám jedno i já: chci, aby se mým hlavním profesním zaměřením stala expertní AI. Se vší skromností se v této oblasti považuji za odborníka, možná i experta. Ptám se proto, zda by někoho zajímalo se se mnou na toto téma potkat a promluvit si. Třeba z toho vznikne zajímavá a oboustranně užitečná spolupráce.
 
 ## Udělal jsem skill pro AI pro tvorbu a převod textů do ETR
 
@@ -81,6 +99,10 @@ Udělal jsem [Mikroweb s nástroji nejen pro AI ke tvorbě snadno čitelného te
 A tam najdete nejen samotný AI skill fungující ve všech nástrojích, ale i další technicky orientované nástroje, jako jsou sémantická jazyková pravidla pro český i anglický ETR apod. Koho to zajímá, mrkněte se sami.
 
 Cílem je, aby úřadům a dalším institucím tvořícím texty v ETR umělá inteligence pomáhala, oni se to tím učili a hlavné aby se konečně hnula tvorba ETR nejen ve veřejné správě.
+
+Jak to funguje? Stáhnete si připravený skill (což jsou detailní instrukce a skripty pro AI) a nasadíte si si ho na váš AI nástroj (návody pro nejběžnější jsou na tom webu). Pak jen řeknete, aby použila skin etr a dáte jí vstupní text, třeba nějaké podmínky pro klienty apod. A výstupem bude text ve formátu ETR.
+
+Skill jsme trénovali na přibližně 1500 iteracích, ale samozřejmě, pokud budou nějaké poznatky a náměty na vylepšení, rádi vydáme novou verzi. A mimochodem na onom mikrowebu, jak už jsem psal, je těch jazykových nástrojů pro ETR více.
 
 
 ## Přejmenoval jsem Blogísek na Články
