@@ -1,5 +1,8 @@
 # Aktuality
 
+9.12.2026: Máme nový systém na weby a to [WikiWeb](https://nastroje.egdilna.cz/#wikiweb), což je napůl systém pro wiki a napůl pro web, ať už statický a nebo polodynamický. No a hned jsme začali s převodem našich webů do tohoto systému. Už funguje https://www.egdilna.cz a https://nastroje.egdilna.cz a https://www.diginemocnice.cz
+
+
 22.9.2026: Na https://shm.to/etrcz je můj nový skill pro tvorbu ETR textů, informace s vysvětlením v sekci Články i tady na webu.
 
 
